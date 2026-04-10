@@ -1,7 +1,7 @@
 const About = () => {
     return (
-        <div>
-            <h1>This is about</h1>
+        <div className="min-h-[80vh] flex justify-center items-center">
+            <h1 className="text-2xl font-bold">About</h1>
         </div>
     );
 };

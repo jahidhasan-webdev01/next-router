@@ -1,7 +1,7 @@
 const Dashboard = () => {
     return (
-        <div>
-            <h1>Dashboard, nested layout</h1>
+        <div className="min-h-[80vh] flex justify-center items-center">
+            <h1 className="text-2xl font-bold">Dashboard</h1>
         </div>
     );
 };
